@@ -1,10 +1,7 @@
-# Generated SQLite database and CSV data files
 *.db
 users.csv
 transactions.csv
 experiment.csv
-
-# Jupyter / Colab checkpoints & Python cache
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
